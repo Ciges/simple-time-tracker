@@ -1,0 +1,10 @@
+{
+  "timestampFormat": "YYYY-MM-DD HH:mm",
+  "editableTimestampFormat": "YYYY-MM-DD HH:mm:ss",
+  "csvDelimiter": ",",
+  "fineGrainedDurations": true,
+  "reverseSegmentOrder": false,
+  "timestampDurations": false,
+  "showToday": true,
+  "useMonospacedFont": false
+}
